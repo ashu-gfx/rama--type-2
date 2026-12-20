@@ -1,0 +1,23 @@
+<svg width="600" height="750" viewBox="0 0 600 750" fill="none" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Ashutosh Gupta">
+  <defs>
+    <linearGradient id="agBg" x1="600" y1="0" x2="0" y2="750" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#22201E"/>
+      <stop offset="100%" stop-color="#0D0C0C"/>
+    </linearGradient>
+    <radialGradient id="agGlow" cx="0.25" cy="0.25" r="0.65">
+      <stop offset="0%" stop-color="#FFFFFF" stop-opacity="0.14"/>
+      <stop offset="100%" stop-color="#FFFFFF" stop-opacity="0"/>
+    </radialGradient>
+  </defs>
+  <rect width="600" height="750" fill="url(#agBg)"/>
+  <rect width="600" height="750" fill="url(#agGlow)"/>
+  <g opacity="0.08" stroke="#FFFFFF" stroke-width="1">
+    <path d="M0 150H600M0 300H600M0 450H600M0 600H600"/>
+    <path d="M150 0V750M300 0V750M450 0V750"/>
+  </g>
+  <path d="M90 190 Q200 70 310 190 T530 190" stroke="#FFFFFF" stroke-opacity="0.16" stroke-width="2" fill="none"/>
+  <path d="M90 218 Q200 98 310 218 T530 218" stroke="#FFFFFF" stroke-opacity="0.08" stroke-width="1.5" fill="none"/>
+  <text x="52" y="88" fill="#FFFFFF" fill-opacity="0.55" font-family="Inter, Arial, Helvetica, sans-serif" font-size="18" font-weight="600" letter-spacing="0.22em">REPL / MEMBER 02</text>
+  <text x="300" y="405" text-anchor="middle" fill="#FFFFFF" font-family="Inter, Arial, Helvetica, sans-serif" font-size="190" font-weight="700" letter-spacing="-0.04em" opacity="0.94">AG</text>
+  <text x="300" y="468" text-anchor="middle" fill="#FFFFFF" fill-opacity="0.6" font-family="Inter, Arial, Helvetica, sans-serif" font-size="20" font-weight="500" letter-spacing="0.18em">UI/UX · GSAP · MOTION</text>
+</svg>

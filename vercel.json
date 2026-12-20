@@ -1,0 +1,12 @@
+{
+  "framework": null,
+  "buildCommand": "node --check server.js",
+  "outputDirectory": "public",
+  "cleanUrls": true,
+  "redirects": [
+    { "source": "/services-details-1.html", "destination": "/services-details.html", "permanent": false },
+    { "source": "/service-details-1.html", "destination": "/services-details.html", "permanent": false },
+    { "source": "/services.html", "destination": "/services-1.html", "permanent": false },
+    { "source": "/faqs-1.html", "destination": "/faqs.html", "permanent": false }
+  ]
+}

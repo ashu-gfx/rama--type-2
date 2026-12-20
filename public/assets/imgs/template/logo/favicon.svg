@@ -1,0 +1,6 @@
+<svg width="32" height="32" viewBox="0 0 32 32" fill="none" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="REPL Logo">
+  <rect x="1" y="1" width="30" height="30" rx="6" fill="#0F0F0F"/>
+  <path d="M9 23V9H16.5C19.2 9 21 10.6 21 13.2C21 15.1 19.9 16.5 18.1 17L21.5 23H18.1L15.1 17.5H12V23H9ZM12 15H16.1C17.3 15 18 14.3 18 13.2C18 12.1 17.3 11.4 16.1 11.4H12V15Z" fill="#FFFFFF"/>
+  <circle cx="23.5" cy="9.5" r="2.2" fill="#FFFFFF" opacity="0.75"/>
+  <path d="M23.5 13.5V23" stroke="#FFFFFF" stroke-width="1.6" stroke-linecap="round" opacity="0.45"/>
+</svg>
